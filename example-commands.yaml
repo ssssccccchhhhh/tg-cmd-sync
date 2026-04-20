@@ -1,0 +1,19 @@
+# Example tg-cmd-sync configuration.
+# Copy to your project as `scripts/telegram-commands.yaml` (or any path)
+# and edit the `commands:` list to match your bot.
+
+commands:
+  - command: start
+    description: Start interacting with the bot
+  - command: help
+    description: Show help
+
+# Optional. Defaults to all three scopes (recommended for UI autocomplete parity).
+# scopes:
+#   - default
+#   - all_private_chats
+#   - all_group_chats
+
+# Optional. Override the env var that holds the bot token.
+# Defaults to TELEGRAM_BOT_TOKEN.
+# bot_token_env: MY_BOT_TOKEN

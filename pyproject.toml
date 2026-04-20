@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tg-cmd-sync"
+version = "0.1.0"
+description = "Register Telegram Bot slash commands (/-autocomplete) from a YAML file across all scopes"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Mr. Song" }]
+license = { text = "MIT" }
+dependencies = [
+  "PyYAML>=6.0",
+]
+
+[project.scripts]
+tg-cmd-sync = "tg_cmd_sync:main"
+
+[tool.setuptools]
+py-modules = ["tg_cmd_sync"]
